@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Design and development by Spade / AceOfEntertainment -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e8f4b5">
+  <meta name="description" content="Juice Joint on North Main. Explore juices, smoothies and açaí bowls near San Antonio College.">
+  <title>Juice Joint — North Main, San Antonio</title>
+  <link rel="icon" href="assets/pineapple.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/tropical-fruit-background.png">
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="script.js?v=4" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="concept-note">A student website concept by Spade <a href="#credits">Project details ↗</a></div>
+
+  <main id="main">
+    <!-- 01 / A DIGITAL VERSION OF THE NORTH MAIN STOREFRONT -->
+    <section class="storefront" id="top" aria-labelledby="store-sign">
+      <header class="store-fascia">
+        <a class="pineapple-sign" href="#top" aria-label="Juice Joint home"><img src="assets/pineapple.svg" alt="Pineapple" width="65" height="98"></a>
+        <h1 id="store-sign">JUICE JOINT</h1>
+        <p>JUICES · SMOOTHIES · AÇAÍ BOWLS</p>
+      </header>
+      <div class="store-windows">
+        <div class="fruit-window fruit-window-left" aria-hidden="true"></div>
+        <div class="store-entry">
+          <nav id="navigation" aria-label="Main navigation"><a href="#menu">Menu</a><a href="#joint">The joint</a><a href="#visit">Visit us</a></nav>
+          <div class="glass-door">
+            <p class="door-address">1621 N MAIN AVE<br>SUITE 4</p>
+            <div class="door-welcome"><p class="kicker">SAN ANTONIO, TEXAS</p><h2>Juices, smoothies<br>&amp; açaí bowls</h2><p>Near San Antonio College</p><a class="button door-primary" href="#menu">Explore the menu <span aria-hidden="true">↗</span></a><a class="door-order" href="#order">Order online ↗</a></div>
+            <span class="door-handle" aria-hidden="true"></span>
+          </div>
+        </div>
+        <div class="fruit-window fruit-window-right" aria-hidden="true"></div>
+      </div>
+      <!-- The brick base carries the information visitors need first. -->
+      <div class="store-brick-info" aria-label="Quick visit information">
+        <div class="brick-plaque"><span>FIND US</span><a href="https://www.google.com/maps/dir/?api=1&amp;destination=1621+N+Main+Ave+Suite+4+San+Antonio+TX+78212" target="_blank" rel="noopener noreferrer">1621 N Main Ave · Suite 4 ↗</a><p>San Antonio, TX 78212</p></div>
+        <div class="brick-plaque"><span>PLAN YOUR VISIT</span><a href="tel:+12102671241">(210) 267-1241</a><p>Call for current hours · Parking out back</p></div>
+        <div class="brick-plaque"><span>PICK SOMETHING UP</span><a href="#order">Order online ↗</a><p>DoorDash · Uber Eats · Caviar</p></div>
+      </div>
+    </section>
+
+    <!-- 03 / THE MENU: COLORED TYPE, NOT A GRID OF CARDS -->
+    <section class="menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="menu-intro">
+        <p class="kicker">JUICES, SMOOTHIES &amp; BOWLS</p>
+        <h2 id="menu-title">Menu</h2>
+        <p>Browse by category</p>
+      </div>
+      <div class="menu-layout">
+        <div class="menu-choices" aria-label="Explore menu categories">
+          <button type="button" class="menu-choice" data-category="juice" aria-pressed="true" aria-controls="menu-detail"><span class="choice-number">01</span><span>JUICES</span><span class="choice-arrow" aria-hidden="true">↗</span></button>
+          <button type="button" class="menu-choice" data-category="smoothie" aria-pressed="false" aria-controls="menu-detail"><span class="choice-number">02</span><span>SMOOTHIES</span><span class="choice-arrow" aria-hidden="true">↗</span></button>
+          <button type="button" class="menu-choice" data-category="bowl" aria-pressed="false" aria-controls="menu-detail"><span class="choice-number">03</span><span>AÇAÍ BOWLS</span><span class="choice-arrow" aria-hidden="true">↗</span></button>
+        </div>
+        <div class="menu-detail" id="menu-detail" data-current="juice">
+          <span class="detail-number" aria-hidden="true">01</span>
+          <div class="detail-content" aria-live="polite" aria-atomic="true">
+            <p class="kicker" id="detail-label">PRESSED JUICE</p>
+            <h3 id="detail-title">Pressed juices</h3>
+            <p id="detail-copy">Pressed juices including Hydrate, plus lemon ginger shots</p>
+          </div>
+          <a class="button outline" href="https://coverage-592410df3befef9302b96660ec8d8ee2.web.ordersave.com/menu" target="_blank" rel="noopener noreferrer">View full menu <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="menu-footnote"><p>See the shop menu for selections, ingredients and prices</p><a href="tel:+12102671241">Questions? Call the shop ↗</a></div>
+      <noscript><div class="no-js-menu"><p><strong>Smoothies:</strong> Green Alert, X-Press, Tropic and The Flex are listed on the shop’s website.</p><p><strong>Açaí bowls:</strong> Explore the shop’s bowl options and toppings on its current menu.</p></div></noscript>
+    </section>
+
+    <!-- ORDERING / EXTERNAL PLATFORMS -->
+    <section class="order-section" id="order" aria-labelledby="order-title">
+      <div><p class="kicker">ORDER ONLINE</p><h2 id="order-title">Order online</h2><p>Choose a service for current prices, availability and pickup or delivery options</p></div>
+      <div class="order-links">
+        <a href="https://www.doordash.com/store/juice-joint-san-antonio-250764/1610688/?pickup=true" target="_blank" rel="noopener noreferrer">DoorDash <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+        <a href="https://www.ubereats.com/store/juice-joint/8lSl6rWgRwKG6xr9HbVTqA?diningMode=PICKUP" target="_blank" rel="noopener noreferrer">Uber Eats <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+        <a href="https://www.trycaviar.com/store/juice-joint-san-antonio-250764/?pickup=true" target="_blank" rel="noopener noreferrer">Caviar <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+      </div>
+    </section>
+
+    <!-- 04 / THE SPACE -->
+    <section class="joint" id="joint" aria-labelledby="joint-title">
+      <div class="joint-heading"><p class="kicker">THE JOINT / NORTH MAIN</p><h2 id="joint-title">Juice Joint on North Main</h2><p>Juices, smoothies and açaí bowls near San Antonio College</p></div>
+      <div class="joint-picture"><img src="assets/interior.webp" alt="Juice Joint seating, colorful chairs, fruit bowl and the Good Times neon sign" width="765" height="1020" loading="lazy"><span class="picture-label">INSIDE JUICE JOINT</span></div>
+      <div class="joint-bottom"><span class="large-star" aria-hidden="true">✳</span><p>Indoor seating for a break between classes, with parking available out back</p><a class="button black" href="#visit">Plan your visit <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <!-- 05 / INSTAGRAM + FACEBOOK -->
+    <section class="social" aria-labelledby="social-title">
+      <div class="social-copy"><p class="kicker">KEEP UP WITH THE SHOP</p><h2 id="social-title">Follow Juice Joint</h2><p>Menu photos and updates from @juicejointsa</p><a class="button white" href="https://www.instagram.com/juicejointsa/" target="_blank" rel="noopener noreferrer">@juicejointsa <span aria-hidden="true">↗</span></a><a class="social-facebook" href="https://www.facebook.com/juicejointsa/" target="_blank" rel="noopener noreferrer">Find Juice Joint on Facebook ↗</a></div>
+      <figure><img src="assets/exterior.webp" alt="The fruit mural and pineapple sign outside Juice Joint on a sunny day" width="765" height="1020" loading="lazy"><figcaption>JUICE JOINT / SAN ANTONIO</figcaption></figure>
+    </section>
+
+    <!-- 06 / VISIT -->
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div class="visit-top"><p class="kicker">FIND US / SAN ANTONIO</p><h2 id="visit-title">Visit us</h2></div>
+      <div class="visit-layout">
+        <div class="visit-address"><span class="address-label">JUICE JOINT</span><address>1621 N Main Ave<br>Suite 4<br>San Antonio, TX 78212</address><div class="visit-actions"><a class="button black" href="https://www.google.com/maps/dir/?api=1&amp;destination=1621+N+Main+Ave+Suite+4+San+Antonio+TX+78212" target="_blank" rel="noopener noreferrer">Get directions <span aria-hidden="true">↗</span></a><a class="phone" href="tel:+12102671241">(210) 267-1241</a></div></div>
+        <div class="visit-faq"><details open><summary>Hours &amp; parking <span aria-hidden="true">＋</span></summary><p>Call or check social media for current hours · Parking available out back</p></details><details><summary>Ordering online <span aria-hidden="true">＋</span></summary><p>DoorDash, Uber Eats and Caviar · Check your service for prices, fees and availability</p><a href="#order">Choose an ordering platform ↗</a></details><details><summary>Your first visit <span aria-hidden="true">＋</span></summary><p>Ask the team for recommendations, ingredient details or allergy information</p></details></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 07 / FOOTER + CREDITS -->
+  <footer class="footer"><div class="footer-top"><a href="index.html" class="wordmark">JUICE JOINT<span>ON NORTH MAIN</span></a><a href="#main">Back to top ↑</a></div><div class="footer-links"><span>San Antonio, Texas</span><a href="https://www.instagram.com/juicejointsa/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.facebook.com/juicejointsa/" target="_blank" rel="noopener noreferrer">Facebook ↗</a></div><details id="credits"><summary>About this student concept &amp; photo credits</summary><p>Independent homepage design study by Spade / AceOfEntertainment, inspired by Juice Joint’s North Main storefront, with original decorative fruit artwork for a San Antonio College advertising project. This is not Juice Joint’s official website. Shop photographs were supplied for the project; photographer names have not been provided. The decorative fruit background is AI-generated artwork, not a photograph of the shop’s products. Contact details and menu references come from the shop’s existing website. The text wordmark is a design concept, not a supplied official logo.</p></details></footer>
+</body>
+</html>
